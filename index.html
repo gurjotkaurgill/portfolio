@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gurjot's Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap');
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body>
+    <header
+        class="sticky top-0 z-50 bg-opacity-90 backdrop-filter backdrop-blur-lg bg-gray-900 border-b border-gray-800">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <a href="#intro" class="text-xl font-bold text-white flex items-center">
+                    <!--
+                    <span class="code-font text-purple-500">&lt;</span>
+                    <span class="mx-1">DevPortfolio</span>
+                    <span class="code-font text-purple-500">/&gt;</span>
+                    -->
+                    <img src="./images/GG logo.png" alt="GG Logo" class="h-12 w-12 mr-2">
+                </a>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#intro" class="nav-link text-gray-300 hover:text-white transition-colors">Intro</a>
+                    <a href="#about" class="nav-link text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="#education" class="nav-link text-gray-300 hover:text-white transition-colors">Education</a>
+                    <a href="#experience"
+                        class="nav-link text-gray-300 hover:text-white transition-colors">Experience</a>
+                    <a href="#projects" class="nav-link text-gray-300 hover:text-white transition-colors">Projects</a>
+                    <a href="#resume" class="nav-link text-gray-300 hover:text-white transition-colors">Resume</a>
+                    <a href="#contact" class="nav-link text-gray-300 hover:text-white transition-colors">Contact</a>
+                </nav>
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 border-b border-gray-800">
+            <div class="container mx-auto px-4 py-2">
+                <div class="flex flex-col space-y-3">
+                    <a href="#intro" class="text-gray-300 hover:text-white transition-colors py-2">Intro</a>
+                    <a href="#about" class="text-gray-300 hover:text-white transition-colors py-2">About</a>
+                    <a href="#education" class="text-gray-300 hover:text-white transition-colors py-2">Education</a>
+                    <a href="#experience" class="text-gray-300 hover:text-white transition-colors py-2">Experience</a>
+                    <a href="#projects" class="text-gray-300 hover:text-white transition-colors py-2">Projects</a>
+                    <a href="#resume" class="text-gray-300 hover:text-white transition-colors py-2">Resume</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition-colors py-2">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section id="intro" class="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                    <span class="text-white">Hi, I'm </span>
+                    <span class="text-purple-500">Gurjot Gill</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-8">An Aspiring Software Developer</p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#contact" class="btn-primary px-6 py-3 rounded-lg text-white font-medium">Get In Touch</a>
+                    <a href="#projects"
+                        class="bg-transparent border-2 border-purple-500 px-6 py-3 rounded-lg text-white font-medium hover:bg-purple-500 hover:bg-opacity-20 transition-colors">View
+                        Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">About Me</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div class="flex flex-col justify-center">
+                        <div class="mb-8">
+                            <h3 class="text-2xl font-semibold mb-4 text-purple-500">Who Am I?</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                I'm an aspiring software developer passionate about creating efficient and user-friendly
+                                applications.
+                                My journey in technology began with a curiosity about how digital systems work and
+                                evolved into a career building innovative software applications.
+                                I specialize in full-stack development, with expertise in both frontend and backend
+                                technologies. I enjoy working on projects that challenge me to learn new skills and push
+                                the boundaries of what's possible.
+                                Currently seeking a full time position where I can apply my technical skills and grow
+                                as a developer.
+                                I believe in continuous learning and am excited to contribute to innovative projects
+                                that make a difference.
+                            </p>
+                        </div>
+                        <div class="mb-8">
+                            <h3 class="text-2xl font-semibold mb-4 text-purple-500">My Goal</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                My goal is to secure a software development position where I can apply my
+                                education
+                                and skills to real-world problems. I aim to grow into a versatile developer who can work
+                                across
+                                multiple technologies and platforms, while continuously expanding my knowledge and
+                                expertise.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-lg">
+                            <!--
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#2D3748"/>
+                            <circle cx="100" cy="70" r="40" fill="#8B5CF6"/>
+                            <rect x="60" y="120" width="80" height="60" fill="#8B5CF6"/>
+                            <circle cx="75" cy="60" r="8" fill="white"/>
+                            <circle cx="125" cy="60" r="8" fill="white"/>
+                            <path d="M80 90 Q100 110 120 90" stroke="white" stroke-width="3" fill="none"/>
+                        </svg>
+                        -->
+                            <img src="./images/photo8.jpg" alt="Gurjot's Picture 1" class="w-full h-full object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-lg">
+                            <!--
+                        <svg class="w-full h-full" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="200" height="200" fill="#2D3748"/>
+                            <rect x="40" y="40" width="120" height="80" fill="#8B5CF6"/>
+                            <rect x="60" y="60" width="80" height="40" fill="#2D3748"/>
+                            <circle cx="100" cy="140" r="20" fill="#8B5CF6"/>
+                            <rect x="90" y="120" width="20" height="20" fill="#8B5CF6"/>
+                        </svg>
+                        -->
+                            <img src="./images/Dress Photo cropped.png" alt="Gurjot's Picture 2"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div class="col-span-2">
+                            <h3 class="text-2xl font-semibold mb-4 text-purple-500">My Interests</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-center">
+                                    <div class="interest-icon">
+                                        <i class="fas fa-dumbbell text-white"></i>
+                                    </div>
+                                    <span class="text-gray-300">Lifting weights at the gym (limited cardio please
+                                        😅)</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="interest-icon">
+                                        <i class="fas fa-paw text-white"></i>
+                                    </div>
+                                    <span class="text-gray-300">Animal watching - especially dogs</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="interest-icon">
+                                        <i class="fas fa-puzzle-piece text-white"></i>
+                                    </div>
+                                    <span class="text-gray-300">Games like Sudoku, Tic Tac Toe, and Word Search</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="interest-icon">
+                                        <i class="fas fa-table-tennis text-white"></i>
+                                    </div>
+                                    <span class="text-gray-300">Playing badminton occasionally</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="interest-icon">
+                                        <i class="fas fa-users text-white"></i>
+                                    </div>
+                                    <span class="text-gray-300">Ambivert - enjoying both social time and solitude</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-16 bg-gray-800">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">Education & Certifications</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2">
+                        <h3 class="text-2xl font-semibold mb-6 text-purple-500"><a
+                                href="https://www.linkedin.com/in/gurjotkaurgill/details/education/" target="_blank"
+                                class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Academic
+                                Background<i class="fas fa-external-link-alt ml-2 text-xs"></i></a></h3>
+                        <div class="space-y-8">
+                            <div class="timeline-item">
+                                <h4 class="text-xl font-medium text-white">Bachelor of Computer Applications - Data
+                                    Analytics</h4>
+                                <p class="text-gray-400">Amity University, Asynchronous Online</p>
+                                <p class="text-gray-500 text-sm mt-1">July 2023 - Aug 2026</p>
+                            </div>
+
+                            <div class="timeline-item">
+                                <h4 class="text-xl font-medium text-white">Mobile Application Development & Azure
+                                    Fundamentals</h4>
+                                <p class="text-gray-400">Seneca Polytechnic, Toronto, ON</p>
+                                <p class="text-gray-500 text-sm mt-1">Sep 2023 - Feb 2024</p>
+                            </div>
+
+                            <div class="timeline-item">
+                                <h4 class="text-xl font-medium text-white">Computer Systems Technician - Software
+                                    Engineering</h4>
+                                <p class="text-gray-400">Sheridan College, Brampton, ON</p>
+                                <p class="text-gray-500 text-sm mt-1">Jan 2019 - April 2020</p>
+                                <p class="text-gray-400 mt-2">Honors graduate</p>
+                            </div>
+
+                            <div class="timeline-item">
+                                <h4 class="text-xl font-medium text-white">High School - Grade 12 (Non Medical)</h4>
+                                <p class="text-gray-400">Green Land Sr. Sec. Public School</p>
+                                <p class="text-gray-500 text-sm mt-1">Completed March 2018</p>
+                                <p class="text-gray-400 mt-2">Physics, Chemistry, Mathematics, Computer Science</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-12">
+                            <h3 class="text-2xl font-semibold mb-6 text-purple-500"><a
+                                    href="https://www.linkedin.com/in/gurjotkaurgill/details/certifications/"
+                                    target="_blank"
+                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Certifications<i
+                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h3>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="card p-4">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fab fa-android text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://androidatc.com/_transcript.php?action=public&u=l9bgzuHj0M2enGNjkaak2dzKzZ5elJ%2FO"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Android
+                                                    Certified Application Developer<i
+                                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h4>
+                                            <!--<p class="text-sm text-gray-400">Android ATC</p>-->
+                                            <p class="text-sm">Android ATC</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card p-4">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fab fa-microsoft text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://learn.microsoft.com/en-us/users/gurjotkaurgill/credentials/b4c2ec4bfdf69d75?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Microsoft
+                                                    Certified:
+                                                    Azure Fundamentals (AZ900)<i
+                                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h4>
+                                            <p class="text-sm">Microsoft</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card p-4">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fas fa-users-cog text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://bcert.me/bc/html/show-badge.html?b=idhhstze"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Certified
+                                                    Scrum Master<i
+                                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h4>
+                                            <p class="text-sm">Scrum Alliance</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card p-4">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fas fa-tasks text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://alison.com/certification/check/6024d319da"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Agile
+                                                    Project Management<i
+                                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h4>
+                                            <p class="text-sm">Alison</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card p-4">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fas fa-code text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://www.credly.com/badges/eb21206b-f231-4362-8802-6464af045388/linked_in_profile"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Web
+                                                    Development Fundamentals<i
+                                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h4>
+                                            <p class="text-sm">IBM SkillsBuild</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card p-4">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fab fa-js text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://www.freecodecamp.org/certification/gurjotkaurgill/javascript-algorithms-and-data-structures-v8"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">JavaScript
+                                                    Algorithms and Data Structures<i
+                                                        class="fas fa-external-link-alt ml-2 text-xs"></i></a></h4>
+                                            <p class="text-sm">FreeCodeCamp</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="card p-4 md:col-span-2">
+                                    <div class="flex items-center">
+                                        <div class="rounded-full bg-purple-500 p-2 mr-3">
+                                            <i class="fas fa-mobile-alt text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-medium"><a
+                                                    href="https://www.freecodecamp.org/certification/gurjotkaurgill/responsive-web-design"
+                                                    target="_blank"
+                                                    class="underline text-purple-400 hover:text-purple-300 hover:underline flex items-center">Responsive
+                                                    Web Design<i class="fas fa-external-link-alt ml-2 text-xs"></i></a>
+                                            </h4>
+                                            <p class="text-sm">FreeCodeCamp</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-1">
+                        <div class="sticky top-24">
+                            <div class="rounded-lg overflow-hidden mb-6">
+                                <!--
+                            <svg class="w-full h-64" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="400" height="300" fill="#2D3748"/>
+                                <rect x="50" y="50" width="300" height="200" fill="#8B5CF6" rx="10"/>
+                                <rect x="70" y="70" width="260" height="30" fill="white" rx="5"/>
+                                <rect x="70" y="110" width="120" height="20" fill="white" rx="5"/>
+                                <rect x="70" y="140" width="180" height="20" fill="white" rx="5"/>
+                                <rect x="70" y="170" width="150" height="20" fill="white" rx="5"/>
+                                <rect x="70" y="200" width="200" height="20" fill="white" rx="5"/>
+                                <circle cx="320" cy="150" r="30" fill="#FCD34D"/>
+                            </svg>
+                            -->
+                                <img src="./images/graduation2.jpg" alt="Graduation Day Photo"
+                                    class="w-full h-64 object-cover">
+                            </div>
+                            <div class="card p-6">
+                                <h3 class="text-xl font-semibold mb-4">Skills</h3>
+                                <div class="space-y-6">
+                                    <div class="skill-category">
+                                        <h3>Languages</h3>
+                                        <div class="skill-list">
+                                            <span class="skill-item">JavaScript</span>
+                                            <span class="skill-item">Python</span>
+                                            <span class="skill-item">Java</span>
+                                            <span class="skill-item">SQL</span>
+                                            <span class="skill-item">HTML/CSS</span>
+                                            <span class="skill-item">C#</span>
+                                            <span class="skill-item">C++</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="skill-category">
+                                        <h3>Frameworks</h3>
+                                        <div class="skill-list">
+                                            <span class="skill-item">React</span>
+                                            <span class="skill-item">Node.js</span>
+                                            <span class="skill-item">Express</span>
+                                            <span class="skill-item">MongoDB</span>
+                                            <span class="skill-item">.NET</span>
+                                            <span class="skill-item">Android SDK</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="skill-category">
+                                        <h3>Tools</h3>
+                                        <div class="skill-list">
+                                            <span class="skill-item">Git</span>
+                                            <span class="skill-item">GitHub</span>
+                                            <span class="skill-item">VS Code</span>
+                                            <span class="skill-item">Visual Studio</span>
+                                            <span class="skill-item">Apache NetBeans</span>
+                                            <span class="skill-item">MySQL</span>
+                                            <span class="skill-item">Android Studio</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="skill-category">
+                                        <h3>Other</h3>
+                                        <div class="skill-list">
+                                            <span class="skill-item">Database Design</span>
+                                            <span class="skill-item">RESTful APIs</span>
+                                            <span class="skill-item">Agile Methodology</span>
+                                            <span class="skill-item">UI/UX Design</span>
+                                            <span class="skill-item">Problem Solving</span>
+                                            <span class="skill-item">Team Collaboration</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-16 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">Experience</h2>
+
+                <div class="max-w-4xl mx-auto">
+                    <div class="space-y-10">
+                        <!-- Concierge -->
+                        <div class="experience-card">
+                            <div class="mb-3">
+                                <h3 class="text-2xl font-semibold text-white">Concierge</h3>
+                                <div class="flex flex-wrap justify-between items-center">
+                                    <p class="text-purple-400 font-medium">Pillar Security · Casual / On-call</p>
+                                    <p class="text-gray-400 text-sm">Jul 2024 - May 2025</p>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-4">Toronto, Ontario, Canada</p>
+                            </div>
+
+                            <ul class="list-disc pl-5 text-gray-300 space-y-2">
+                                <li>Enhanced customer support in high-traffic environments, achieving a significant
+                                    increase in
+                                    operational efficiency by ensuring smooth operations and security compliance.</li>
+                                <li>Assisted 20+ individuals daily with inquiries, leveraging strong problem-solving
+                                    skills to improve customer satisfaction.</li>
+                                <li>Monitored & reported 30+ incidents using logging systems, demonstrating attention to
+                                    detail & accountability, reducing incident response time by 98%.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Telecommunications Technician -->
+                        <div class="experience-card">
+                            <div class="mb-3">
+                                <h3 class="text-2xl font-semibold text-white">Telecommunications Technician</h3>
+                                <div class="flex flex-wrap justify-between items-center">
+                                    <p class="text-purple-400 font-medium">CTDI · Permanent Full-time</p>
+                                    <p class="text-gray-400 text-sm">Apr 2021 - Aug 2023</p>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-4">Mississauga, Ontario, Canada</p>
+                            </div>
+
+                            <ul class="list-disc pl-5 text-gray-300 space-y-2">
+                                <li>Installed, configured & maintained telecom equipment, ensuring peak device
+                                    performance & reducing downtime.</li>
+                                <li>Diagnosed & resolved 25+ hardware/software issues monthly, minimizing downtime &
+                                    improving system reliability.</li>
+                                <li>Tested repaired devices to ensure they met industry standards.</li>
+                                <li>Provided remote support & troubleshooting for network connectivity, enhancing device
+                                    functionality & user satisfaction.</li>
+                                <li>Maintained documentation of 500+ customer interactions & issue resolutions within
+                                    ticketing systems, improving process efficiency by 30%.</li>
+                            </ul>
+                        </div>
+
+                        <!-- OneTHP Software Support Member -->
+                        <div class="experience-card">
+                            <div class="mb-3">
+                                <h3 class="text-2xl font-semibold text-white">OneTHP Software Support Member (HIS
+                                    implementation)</h3>
+                                <div class="flex flex-wrap justify-between items-center">
+                                    <p class="text-purple-400 font-medium">Trillium Health Partners · Contract Full-time
+                                    </p>
+                                    <p class="text-gray-400 text-sm">Oct 2020 - Dec 2020</p>
+                                </div>
+                                <p class="text-gray-400 text-sm mb-4">Mississauga, Ontario, Canada</p>
+                            </div>
+
+                            <ul class="list-disc pl-5 text-gray-300 space-y-2">
+                                <li>Supported the Health Information System (HIS) implementation phase at Trillium
+                                    Health Partners.</li>
+                                <li>Provided frontline technical support for EPIC software implementation, resolving 95+
+                                    staff queries & improving workflow efficiency by 90%.</li>
+                                <li>Assisted hospital staff with queries and troubleshooting, enhancing user experience.
+                                </li>
+                                <li>Supported 90+ users via phone, in-person, ensuring high-quality customer
+                                    service & user satisfaction.</li>
+                                <li>Documented resolutions & escalated 8+ complex issues to Level 2 support teams,
+                                    improving resolution time by 80%.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 text-center">
+                        <a href="#contact" class="btn-primary inline-block px-6 py-3 rounded-lg text-white font-medium">
+                            Let's Connect!
+                        </a>
+                        <p class="text-gray-400 mt-4">
+                            I'm eager to bring my skills, enthusiasm, and fresh perspective to your team.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 bg-gray-800">
+            <h2 class="text-3xl font-bold mb-12 text-center">My Projects</h2>
+
+            <div class="mt-12 text-center">
+                <p class="text-gray-400 mt-4">
+                    Below are some samples of my work. Please visit <a href="https://github.com/gurjotkaurgill"
+                        target="_blank" class="underline text-purple-400 hover:text-purple-300 hover:underline">My
+                        GitHub Profile<i class="fas fa-external-link-alt ml-2 text-xs"></i></a> for a complete list
+                    of projects. More projects coming soon! Stay tuned for updates.
+                </p>
+            </div>
+            <br />
+
+            <!-- Sticky filter bar outside container for full width and no clipping -->
+            <div class="project-filter-bar flex justify-center space-x-2 min-w-max pb-2 bg-gray-900 z-20">
+                <button
+                    class="tech-filter active w-32 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                    data-tech="all">
+                    All Projects
+                </button>
+                <button
+                    class="tech-filter w-40 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                    data-tech="java-swing">
+                    <i class="fab fa-java text-base text-white-500"></i>
+                    <span>Java Swing<br />Single Frame</span>
+                </button>
+                <button
+                    class="tech-filter w-32 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                    data-tech="java-full">
+                    <i class="fa-solid fa-code-branch text-base text-white-500"></i>
+                    <span>Java Full Stack (MySQL)</span>
+                </button>
+                <button
+                    class="tech-filter w-32 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                    data-tech="android-java">
+                    <i class="fab fa-android text-base text-white-500"></i>
+                    <span>Android Java</span>
+                </button>
+                <button
+                    class="tech-filter w-48 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                    data-tech="mern">
+                    <i class="fab fa-react text-base text-white-500"></i>
+                    <span>MERN Stack<br />(MongoDB, Express, React, Node.js)</span>
+                </button>
+                <button
+                    class="tech-filter w-32 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                    data-tech="javascript">
+                    <i class="fab fa-js text-base text-white-500"></i>
+                    <span>JavaScript</span>
+                </button>
+                <!--
+                        <button
+                            class="tech-filter w-32 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                            data-tech="csharp-dotnet">
+                            <i class="fab fa-microsoft text-base text-white-500"></i>
+                            <span>C# & .NET</span>
+                        </button>
+                        <button
+                            class="tech-filter w-32 flex flex-col justify-center items-center px-4 py-2 rounded-lg text-sm font-medium bg-gray-700 hover:bg-purple-500 transition-colors"
+                            data-tech="cpp">
+                            <i class="fas fa-code text-base text-white-500"></i>
+                            <span>C++</span>
+                        </button>
+                        -->
+            </div>
+            <div class="container mx-auto px-4">
+
+                <div id="projects-anchor" style="padding-top:200px;" class="hidden"></div>
+                <br />
+                <div id="projects-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <div class="project-card show card p-5" data-category="java-full">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/employee.png" alt="Employee Management System"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Employee Management System</h3>
+                        <p class="text-gray-400 text-sm mb-4">A desktop-based Employee Management System built using
+                            Java Swing and MySQL. The application allows administrators to perform full CRUD operations,
+                            manage employee records, and navigate between multiple GUI forms.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">MySQL</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JDBC</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">CRUD
+                                Operations</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">GUI
+                                Design</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Authentication</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Exception
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Multi-frame
+                                Navigation</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/EmployeeManagementSystem-JavaFullStack"
+                            target="_blank" class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/phonebook.png" alt="Contacts Management System"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Contacts Management System</h3>
+                        <p class="text-gray-400 text-sm mb-4">A feature-rich contact manager built using Java Swing,
+                            supporting CRUD, search, sort, and data validation.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Single
+                                Frame</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Persistent
+                                storage</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Auto
+                                sort</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Partial
+                                searching</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Selection</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Data
+                                validation</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/ContactManagementSystem_JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="android-java">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-android text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/Exercise Finder.png" alt="Exercise Finder App"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Exercise Finder App</h3>
+                        <p class="text-gray-400 text-sm mb-4">An Android application for finding exercises to target
+                            specific body parts.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Android</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Room
+                                Database</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">External
+                                API</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Recycler
+                                View</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">State
+                                Persistence</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/ExerciseFinderApp_Android" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="javascript">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-js text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/MCQ.png" alt="Quiz App"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Interactive Quiz App</h3>
+                        <p class="text-gray-400 text-sm mb-4">A JavaScript quiz application with timer, score tracking,
+                            and multiple categories.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">HTML/CSS</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">DOM
+                                Manipulation</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Timers</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Conditional
+                                Rendering</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Dynamic
+                                UI</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Category
+                                Filtering</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Score
+                                Tracking</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Responsive
+                                Design</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">User
+                                Interaction</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/InteractiveQuizApp-JavaScript" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="javascript">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-js text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/weather.png" alt="Weather Dashboard"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Weather Dashboard</h3>
+                        <p class="text-gray-400 text-sm mb-4">A JavaScript application that displays weather information
+                            using OpenWeatherMap API.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">HTML/CSS</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">API
+                                Integration</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">DOM
+                                Manipulation</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Responsive
+                                Design</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JSON
+                                Parsing</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/WeatherApp-JavaScript" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-full">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/Airline Mgmt.png" alt="Airline Management System"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Airline Management System</h3>
+                        <p class="text-gray-400 text-sm mb-4">A multi-frame Java Swing and MySQL-based desktop app for
+                            booking and managing airline passenger data.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">MySQL</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JDBC</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">GUI
+                                Design</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">CRUD
+                                Operations</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Database
+                                Integration</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Multi-frame
+                                Navigation</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/AirlineManagementSystem" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-full">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/hotelMgmt.png" alt="Hotel Management System"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Hotel Management System</h3>
+                        <p class="text-gray-400 text-sm mb-4">A desktop-based Hotel Management System that enables hotel
+                            staff to manage bookings, customer records, room availability, and billing efficiently
+                            through an intuitive interface and real-time database integration.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">MySQL</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JDBC</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">CRUD
+                                Operations</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">GUI
+                                Design</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Database
+                                Integration</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Object-Oriented
+                                Programming</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/HotelManagementSystem" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-full">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/chat.png" alt="Chatting App"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Chatting App</h3>
+                        <p class="text-gray-400 text-sm mb-4">A real-time desktop chat application, that allows two
+                            users to exchange messages over the local network through a responsive and minimal GUI.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">AWT</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Socket
+                                Programming</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Client-Server
+                                Architecture</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">GUI
+                                Design</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/ChattingApp-JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-full">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/groupChat.png" alt="Chatting App"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Group Chatting</h3>
+                        <p class="text-gray-400 text-sm mb-4">A real-time desktop chat application that allows multiple
+                            clients to connect to a server and communicate in real-time through a shared group chatroom.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">AWT</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Socket
+                                Programming</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Client-Server
+                                Architecture</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Multi-threading</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/GroupChat-Java" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/notepad.png" alt="Notepad"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Notepad Clone</h3>
+                        <p class="text-gray-400 text-sm mb-4">A lightweight text editor built to replicate Notepad
+                            functionality with menu handling and event responses.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Text
+                                Editor</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JMenu</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Keyboard
+                                & Mouse Event Handling</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/NotepadClone" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/minesweeper.png" alt="Minesweeper"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Minesweeper</h3>
+                        <p class="text-gray-400 text-sm mb-4">Classic Minesweeper game recreated with Java Swing and
+                            interactive mouse-based gameplay logic.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">OOP
+                                Programming</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">MouseAdapter</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">ActionListener</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/Minesweeper_JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/snake.png" alt="Snake Game"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Snake Game</h3>
+                        <p class="text-gray-400 text-sm mb-4">A visually engaging Snake game featuring persistent scores
+                            and smooth controls built with Java graphics.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Graphics</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Data
+                                Persistence</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">KeyListener</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Spring
+                                Framework</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/SnakeGame_JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/pacman.png" alt="PacMan"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">PacMan Game</h3>
+                        <p class="text-gray-400 text-sm mb-4">Retro-style PacMan game developed in Java Swing with
+                            responsive controls and custom asset handling.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">OOP
+                                Programming</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">HashSet</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Driven Programming</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">State
+                                Management</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Image
+                                Handling</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/PacMan_JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/tic tac toe.png" alt="Tic Tac Toe"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Tic Tac Toe</h3>
+                        <p class="text-gray-400 text-sm mb-4">A clean and interactive version of Tic-Tac-Toe built using
+                            Java Swing layouts and game logic.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">OOP</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">BorderLayout</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">GridLayout</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Driven Design</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Arrays</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">String
+                                Manipulation</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/TicTacToe_JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="java-swing">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/sudoku.png" alt="Sudoku"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Sudoku</h3>
+                        <p class="text-gray-400 text-sm mb-4">A Sudoku puzzle game with grid-based input, event-driven
+                            logic, and board validation in Java Swing.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Driven Programming</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">2D
+                                Arrays</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Interactive
+                                Grid Layout</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/Sudoku_JavaSwing" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="android-java">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-android text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/true false.png" alt="True False Quiz App"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">True False Quiz App</h3>
+                        <p class="text-gray-400 text-sm mb-4">An Android application resembling a T/F quiz with
+                            customizable quiz length, progress tracking and dynamic question allocation.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Android</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Multi
+                                Language Support</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Room
+                                Database</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Dialog
+                                Fragments</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Recycler
+                                View</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">State &
+                                Data Persistence</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/True-False_Quiz_App_Android" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <!---->
+                    <!-- C# & .NET Projects
+                    <div class="project-card show card p-5" data-category="csharp-dotnet">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <i class="fab fa-microsoft text-5xl text-purple-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Inventory Management System</h3>
+                        <p class="text-gray-400 text-sm mb-4">A C# Windows Forms application for managing inventory with
+                            barcode scanning support.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">C#</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">.NET</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">SQL
+                                Server</span>
+                        </div>
+                        <a href="#" class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>-->
+
+                    <!-- C++ Projects
+                    <div class="project-card show card p-5" data-category="cpp">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <i class="fas fa-code text-5xl text-purple-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Data Structures Implementation</h3>
+                        <p class="text-gray-400 text-sm mb-4">A collection of common data structures implemented in C++
+                            with performance analysis.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">C++</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Data
+                                Structures</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Algorithms</span>
+                        </div>
+                        <a href="#" class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>-->
+
+                    <!-- MERN Stack Projects -->
+                    <div class="project-card show card p-5" data-category="mern">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-react text-5xl text-purple-500"></i>-->
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Task Management App</h3>
+                        <p class="text-gray-400 text-sm mb-4">A full-stack task management application with user
+                            authentication and real-time updates.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">MongoDB</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Express</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">React</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Node.js</span>
+                        </div>
+                        <a href="#" class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="javascript">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-js text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/dictionary.png" alt="Dictionary"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Dictionary - Word Meaning Finder</h3>
+                        <p class="text-gray-400 text-sm mb-4">A web application that allows users to look up definitions
+                            and pronunciation of English words.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">HTML/CSS</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">API
+                                Integration</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">DOM
+                                Manipulation</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Fetch
+                                API</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Listeners</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Conditional
+                                Rendering</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Responsive
+                                Design</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JSON
+                                Parsing</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/Word-Meaning-Finder" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="javascript">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-js text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/News.png" alt="News" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">News App</h3>
+                        <p class="text-gray-400 text-sm mb-4">A responsive JavaScript web application that fetches
+                            real-time news from NewsAPI.org. Users can browse the latest headlines across multiple
+                            categories like sports, tech, and entertainment, all within a sleek and user-friendly
+                            interface.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">HTML/CSS</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">API
+                                Integration</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Responsive
+                                Design</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Asynchronous
+                                JavaScript</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Category
+                                Filtering</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Interactive
+                                UI/UX</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/NewsApp-JavaScript" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="project-card show card p-5" data-category="javascript">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-js text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/roman numeral converter.png" alt="Roman Numeral Converter"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Roman Numeral Convertor</h3>
+                        <p class="text-gray-400 text-sm mb-4">A simple JavaScript tool that converts numbers between
+                            Roman and Arabic numerals in real-time.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JavaScript</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">HTML/CSS</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">DOM
+                                Manipulation</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Form
+                                Handling</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/Roman-Numeral-Converter---JavaScript" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="py-16 bg-gray-900">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">Resume</h2>
+                <div class="max-w-4xl mx-auto">
+                    <div class="flex justify-end mb-6">
+                        <div class="download-dropdown">
+                            <button id="download-dropdown-btn"
+                                class="btn-primary px-4 py-2 rounded-lg text-white font-medium flex items-center">
+                                <i class="fas fa-download mr-2"></i> Download Resume <i
+                                    class="fas fa-chevron-down ml-2 text-xs"></i>
+                            </button>
+                            <div class="dropdown-content mt-2" id="download-dropdown-content">
+                                <a href="./files/Resume - Gurjot Kaur Gill.pdf" download target="_blank"
+                                    id="download-pdf" class="dropdown-item">
+                                    <i class="far fa-file-pdf"></i> Download PDF
+                                </a>
+                                <a href="./files/Resume - Gurjot Kaur Gill.docx" download id="download-word"
+                                    class="dropdown-item">
+                                    <i class="far fa-file-word"></i> Download Word
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <object class="resume-container" data="./files/Resume - Gurjot Kaur Gill.pdf" type="application/pdf">
+                </object>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-gray-800">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">Get In Touch</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6 text-purple-500">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="rounded-full bg-purple-500 p-3 mr-4">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">Email</h4>
+                                    <p class="text-gray-400">
+                                        <a href="mailto:gurjotgill2308@gmail.com"
+                                            class="hover:underline hover:text-purple-400">
+                                            gurjotgill2308@gmail.com
+                                            <i class="fa-solid fa-share-from-square ml-2"></i>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="rounded-full bg-purple-500 p-3 mr-4">
+                                    <i class="fas fa-phone text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">Phone</h4>
+                                    <p class="text-gray-400">
+                                        <a href="tel:6472232308" class="hover:underline hover:text-purple-400">
+                                            (647) 223-2308
+                                            <i class="fa-solid fa-phone-volume ml-2"></i>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!--<div class="flex items-start">
+                                <div class="rounded-full bg-purple-500 p-3 mr-4">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium mb-1">Location</h4>
+                                    <p class="text-gray-400">Canada</p>
+                                </div>
+                            </div>-->
+                        </div>
+
+                        <div class="mt-10">
+                            <h3 class="text-2xl font-semibold mb-6 text-purple-500">Connect With Me</h3>
+                            <div class="flex space-x-4">
+                                <a href="https://www.linkedin.com/in/gurjotkaurgill/" target="_blank"
+                                    class="rounded-full bg-gray-700 p-3 hover:bg-purple-500 transition-colors">
+                                    <i class="fab fa-linkedin-in text-white"></i>
+                                </a>
+                                <a href="https://github.com/gurjotkaurgill" target="_blank"
+                                    class="rounded-full bg-gray-700 p-3 hover:bg-purple-500 transition-colors">
+                                    <i class="fab fa-github text-white"></i>
+                                </a>
+                                <a href="https://www.facebook.com/gurjotkaur.gill.75" target="_blank"
+                                    class="rounded-full bg-gray-700 p-3 hover:bg-purple-500 transition-colors">
+                                    <i class="fab fa-facebook-f text-white"></i>
+                                </a>
+                                <a href="https://www.instagram.com/gurjotgill2308/" target="_blank"
+                                    class="rounded-full bg-gray-700 p-3 hover:bg-purple-500 transition-colors">
+                                    <i class="fab fa-instagram text-white"></i>
+                                </a>
+                            </div>
+                            <br />
+                            <div class="mt-6 flex-items-start">
+                                <button>
+                                    <a href="https://calendly.com/gurjotgill2308/one-on-one" target="_blank"
+                                        class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 px-6 rounded-lg shadow transition-colors">
+                                        Book a 1-on-1 Chat with Me <i class="fa-solid fa-calendar"></i>
+                                    </a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card p-6">
+                        <h3 class="text-2xl font-semibold mb-6">Send Me a Message</h3>
+                        <form id="contact-form" class="space-y-4"
+                            action="https://formsubmit.co/gurjotgill2308@gmail.com" method="POST"
+                            onsubmit="return handleFormSubmit()">
+
+                            <!-- Hidden field to pass flag -->
+                            <input type="hidden" name="contact_info_missing" id="contact_info_missing" value="No">
+
+                            <!-- Honeypot to block spam bots -->
+                            <input type="text" name="_honey" style="display:none">
+
+                            <!-- Disable captcha -->
+                            <input type="hidden" name="_captcha" value="false">
+
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-400 mb-1">Name</label>
+                                <input type="text" id="name" name="name"
+                                    class="w-full px-4 py-2 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-400 mb-1">Email</label>
+                                <input type="email" id="email" name="email"
+                                    class="w-full px-4 py-2 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-400 mb-1">Phone</label>
+                                <input type="tel" id="phone" name="phone"
+                                    class="w-full px-4 py-2 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            </div>
+
+                            <div>
+                                <label for="subject"
+                                    class="block text-sm font-medium text-gray-400 mb-1">Subject</label>
+                                <input type="text" id="subject" name="subject"
+                                    class="w-full px-4 py-2 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-purple-500">
+                            </div>
+
+                            <div>
+                                <label for="message"
+                                    class="block text-sm font-medium text-gray-400 mb-1">Message</label>
+                                <textarea id="message" name="message" rows="5" required
+                                    class="w-full px-4 py-2 rounded-lg bg-gray-700 border border-gray-600 text-white focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+                            </div>
+
+                            <div>
+                                <button type="submit" class="btn-primary w-full py-3 rounded-lg text-white font-medium">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                        <div id="warning-message" class="mt-4 text-center hidden">
+                            <p class="text-yellow-400">Please provide either your phone number or email. I'll try to
+                                reach you anyway.</p>
+                        </div>
+                        <div id="form-message" class="mt-4 text-center hidden">
+                            <p class="text-green-400">Thank you for your message! I'll get back to you soon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <a href="#intro" class="text-xl font-bold text-white flex items-center">
+                        <img src="./images/GG logo.png" alt="GG Logo" class="h-12 w-12 mr-2">
+                        <!----
+                    <span class="code-font text-purple-500">&lt;</span>
+                    <span class="mx-1">DevPortfolio</span>
+                    <span class="code-font text-purple-500">/&gt;</span>
+                    -->
+                    </a>
+                </div>
+                <div class="text-gray-400 text-sm">
+                    &copy; 2025 Gurjot Kaur Gill. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./scripts/script.js"></script>
+</body>
+
+</html>
