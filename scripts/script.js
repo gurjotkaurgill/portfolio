@@ -61,9 +61,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Contact form submission
 const contactForm = document.getElementById('contact-form');
-const formMessage = document.getElementById('form-message');
+const thankYouMessage = document.getElementById('thankyou-message');
+const warningMessage = document.getElementById('warning-message');
+
+window.onload = function() {
+  thankYouMessage.classList.add('hidden');
+  warningMessage.classList.add('hidden');
+};
 
 /*contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -76,6 +81,7 @@ const formMessage = document.getElementById('form-message');
     }, 5000);
 });*/
 
+// Contact form submission
 document.getElementById('contact-form').addEventListener('submit', async function (event) {
     event.preventDefault(); // prevent the default form submit + redirect
 
@@ -88,11 +94,13 @@ document.getElementById('contact-form').addEventListener('submit', async functio
     form.contact_info_missing.value = contactInfoMissing ? "Yes" : "No";
 
     // Show user message if needed
-    const warning = document.getElementById('warning-message');
     if (contactInfoMissing) {
-        warning.classList.remove('hidden');
+        warningMessage.classList.remove('hidden');
+        setTimeout(() => {
+            warningMessage.classList.add('hidden');
+        }, 10000);
     } else {
-        warning.classList.add('hidden');
+        warningMessage.classList.add('hidden');
     }
 
     // Prepare data to send
@@ -107,7 +115,11 @@ document.getElementById('contact-form').addEventListener('submit', async functio
         .then(response => {
             if (response.ok) {
                 form.reset();
-                document.getElementById('thankyou-message').classList.remove('hidden');
+                // Show thank you message
+                thankYouMessage.classList.remove('hidden');
+                setTimeout(() => {
+                    thankYouMessage.classList.add('hidden');
+                }, 10000);
             } else {
                 alert("There was an error submitting the form.");
             }
