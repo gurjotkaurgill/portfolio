@@ -76,49 +76,47 @@ const formMessage = document.getElementById('form-message');
     }, 5000);
 });*/
 
-function handleFormSubmit(event) {
-    const email = document.getElementById("email").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const contactInfoMissing = (email === "" && phone === "");
-    const warningEl = document.getElementById("warning-message");
-    const thankyouEl = document.getElementById("thankyou-message");
-
-    // Always send the form, just flag the issue
-    document.getElementById("contact_info_missing").value = contactInfoMissing ? "Yes" : "No";
-
-    // Show warning if needed
-    if (contactInfoMissing) {
-        warningEl.classList.remove("hidden");
-    } else {
-        warningEl.classList.add("hidden");
-    }
-
-    // Delay form submission to allow inline message to show
-    event.preventDefault();
+document.getElementById('contact-form').addEventListener('submit', async function (event) {
+    event.preventDefault(); // prevent the default form submit + redirect
 
     const form = event.target;
+    const email = form.email.value.trim();
+    const phone = form.phone.value.trim();
+    const contactInfoMissing = (email === "" && phone === "");
 
-    // Create a temporary form element to send without reloading
+    // Update hidden field to see in email
+    form.contact_info_missing.value = contactInfoMissing ? "Yes" : "No";
+
+    // Show user message if needed
+    const warning = document.getElementById('warning-message');
+    if (contactInfoMissing) {
+        warning.classList.remove('hidden');
+    } else {
+        warning.classList.add('hidden');
+    }
+
+    // Prepare data to send
     const formData = new FormData(form);
 
-    fetch(form.action, {
+    // Send to Formsubmit directly via fetch
+    await fetch("https://formsubmit.co/ajax/gurjotgill2308@gmail.com", {
         method: "POST",
-        body: formData,
-        headers: {
-            'Accept': 'application/json'
-        }
-    }).then(response => {
-        if (response.ok) {
-            form.reset();
-            thankyouEl.classList.remove("hidden");
-            warningEl.classList.add("hidden");
-        } else {
-            alert("Oops! Something went wrong.");
-        }
-    });
-
-    return false; // prevent default
-}
+        headers: { 'Accept': 'application/json' },
+        body: formData
+    })
+        .then(response => {
+            if (response.ok) {
+                form.reset();
+                document.getElementById('thankyou-message').classList.remove('hidden');
+            } else {
+                alert("There was an error submitting the form.");
+            }
+        })
+        .catch(error => {
+            alert("Something went wrong.");
+            console.error(error);
+        });
+});
 
 /*
 // Resume download functionality
