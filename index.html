@@ -15,7 +15,7 @@
 
 <body>
     <header
-        class="sticky top-0 z-50 bg-opacity-90 backdrop-filter backdrop-blur-lg bg-gray-900 border-b border-gray-800">
+        class="sticky top-0 z-[100] bg-opacity-90 backdrop-filter backdrop-blur-lg bg-gray-900 border-b border-gray-800">
         <div class="container w-full mx-auto px-4 py-3">
             <div class="flex justify-between items-center">
                 <a href="#intro" class="text-xl font-bold text-white flex items-center">
@@ -595,6 +595,44 @@
                 <br />
                 <div id="projects-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
+                    <div class="project-card show card p-5" data-category="android-java">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-android text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/Exercise Finder.png" alt="Exercise Finder App"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Exercise Finder App</h3>
+                        <p class="text-gray-400 text-sm mb-4">An Android fitness app built in Java that helps users
+                            discover exercises targeting specific body parts. It features a searchable interface,
+                            categorized listings using RecyclerView, and stores user's favorite exercises with Room
+                            Database.
+                            Exercise data is retrieved in real-time from an external API, with state persistence to
+                            retain user choices.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Android</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Room
+                                Database</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">REST
+                                API</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">RecyclerView</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Live
+                                Data</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">ViewModel</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">State
+                                Persistence</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/ExerciseFinderApp_Android" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
                     <div class="project-card show card p-5" data-category="java-full">
                         <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
                             <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
@@ -602,9 +640,9 @@
                                 class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-lg font-semibold mb-2">Employee Management System</h3>
-                        <p class="text-gray-400 text-sm mb-4">A desktop-based Employee Management System built using
-                            Java Swing and MySQL. The application allows administrators to perform full CRUD operations,
-                            manage employee records, and navigate between multiple GUI forms.</p>
+                        <p class="text-gray-400 text-sm mb-4">A desktop-based Employee Management System that allows
+                            administrators to perform full CRUD operations and
+                            manage employee records.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span
                                 class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
@@ -635,6 +673,42 @@
                         </a>
                     </div>
 
+                    <div class="project-card show card p-5" data-category="mern">
+                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
+                            <!--<i class="fab fa-react text-5xl text-purple-500"></i>-->
+                            <img src="./images/Project Images/FileShare.png" alt="Contacts Management System"
+                                class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">File Sharing App</h3>
+                        <p class="text-gray-400 text-sm mb-4">A full-stack file-sharing web application where users can
+                            upload files and receive a unique shareable link. When the link is accessed, the file is
+                            automatically downloaded.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">MongoDB</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Express.js</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">React</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Node.js</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Multer</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Cloud
+                                MongoDB</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">REST
+                                API</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Secure
+                                File Handling</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Full
+                                Stack Development</span>
+                        </div>
+                        <a href="https://github.com/gurjotkaurgill/FileSharing-MERN" target="_blank"
+                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
+                            View Project <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
                     <div class="project-card show card p-5" data-category="java-swing">
                         <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
                             <!--<i class="fab fa-java text-5xl text-purple-500"></i>-->
@@ -642,55 +716,32 @@
                                 class="w-full h-full object-cover">
                         </div>
                         <h3 class="text-lg font-semibold mb-2">Contacts Management System</h3>
-                        <p class="text-gray-400 text-sm mb-4">A feature-rich contact manager built using Java Swing,
-                            supporting CRUD, search, sort, and data validation.</p>
+                        <p class="text-gray-400 text-sm mb-4">A feature-rich contact manager,
+                            supporting CRUD operations, partial searching, auto-sorting, persistent local storage and
+                            data validation —all within a single-frame layout.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
-                                Swing</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Single
-                                Frame</span>
-                            <span
-                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Persistent
-                                storage</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Auto
-                                sort</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Partial
-                                searching</span>
-                            <span
-                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Selection</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Data
-                                validation</span>
-                        </div>
-                        <a href="https://github.com/gurjotkaurgill/ContactManagementSystem_JavaSwing" target="_blank"
-                            class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
-                            View Project <i class="fas fa-arrow-right ml-1"></i>
-                        </a>
-                    </div>
-
-                    <div class="project-card show card p-5" data-category="android-java">
-                        <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
-                            <!--<i class="fab fa-android text-5xl text-purple-500"></i>-->
-                            <img src="./images/Project Images/Exercise Finder.png" alt="Exercise Finder App"
-                                class="w-full h-full object-cover">
-                        </div>
-                        <h3 class="text-lg font-semibold mb-2">Exercise Finder App</h3>
-                        <p class="text-gray-400 text-sm mb-4">An Android application for finding exercises to target
-                            specific body parts.</p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span
-                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Android</span>
                             <span
                                 class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Room
-                                Database</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">External
-                                API</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Recycler
-                                View</span>
-                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">State
-                                Persistence</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Java
+                                Swing</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">CRUD
+                                Operations</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Persistent
+                                Storage</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Auto
+                                Sort</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Partial
+                                Search</span>
+                            <span
+                                class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Selection
+                                Handling</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Data
+                                Validation</span>
+                            <span class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">Event
+                                Handling</span>
                         </div>
-                        <a href="https://github.com/gurjotkaurgill/ExerciseFinderApp_Android" target="_blank"
+                        <a href="https://github.com/gurjotkaurgill/ContactManagementSystem_JavaSwing" target="_blank"
                             class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
                             View Project <i class="fas fa-arrow-right ml-1"></i>
                         </a>
@@ -1149,9 +1200,10 @@
                     </div>-->
 
                     <!-- MERN Stack Projects -->
+                    <!--
                     <div class="project-card show card p-5" data-category="mern">
                         <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
-                            <!--<i class="fab fa-react text-5xl text-purple-500"></i>-->
+                            <i class="fab fa-react text-5xl text-purple-500"></i>
                         </div>
                         <h3 class="text-lg font-semibold mb-2">Task Management App</h3>
                         <p class="text-gray-400 text-sm mb-4">A full-stack task management application with user
@@ -1169,7 +1221,7 @@
                         <a href="#" class="text-purple-400 text-sm hover:text-purple-300 flex items-center">
                             View Project <i class="fas fa-arrow-right ml-1"></i>
                         </a>
-                    </div>
+                    </div>-->
 
                     <div class="project-card show card p-5" data-category="javascript">
                         <div class="h-40 bg-gray-700 rounded-lg mb-4 flex items-center justify-center">
@@ -1215,9 +1267,9 @@
                         </div>
                         <h3 class="text-lg font-semibold mb-2">News App</h3>
                         <p class="text-gray-400 text-sm mb-4">A responsive JavaScript web application that fetches
-                            real-time news from NewsAPI.org. Users can browse the latest headlines across multiple
-                            categories like sports, tech, and entertainment, all within a sleek and user-friendly
-                            interface.</p>
+                            real-time news from NewsAPI.org, allowing users to browse the latest headlines across
+                            multiple
+                            categories.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span
                                 class="bg-purple-500 bg-opacity-20 text-purple-300 text-xs px-2 py-1 rounded">JavaScript</span>
